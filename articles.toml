@@ -647,3 +647,32 @@ links = [
   "https://www.publicsenat.fr/actualites/politique/affiche-de-lfi-sur-cyril-hanouna-bruno-retailleau-annonce-avoir-saisi-la-justice",
 ]
 images = ["images/hanouna-lfi.jpeg"]
+
+[[article]]
+id = "62"
+title = "Mélenchon sur Jésus : « Je sais qui l'y a mis, paraît-il, ce sont ses propres compatriotes »"
+date = 2020-07-15
+tags = ["antisémitisme", "Mélenchon"]
+description = """Sur BFMTV/RMC (« Bourdin Direct »), on demande à Jean-Luc Mélenchon si les forces de l'ordre doivent « être comme Jésus sur la croix qui ne réplique pas ». Il répond : « Je ne sais pas si Jésus était sur la croix. Je sais qui l'y a mis, paraît-il, ce sont ses propres compatriotes. »
+
+Contexte : l'accusation de « peuple déicide » rend les Juifs collectivement responsables de la mort de Jésus. Pendant des siècles, elle a servi à justifier des persécutions antijuives. L'Église catholique l'a officiellement rejetée en 1965 (déclaration Nostra Ætate, concile Vatican II). Selon les Évangiles et les historiens, la crucifixion a été ordonnée par le préfet romain Ponce Pilate. Plusieurs responsables, dont le CRIF et le député Meyer Habib, ont accusé Mélenchon de reprendre ce cliché."""
+links = [
+  "https://fr.timesofisrael.com/jean-luc-melenchon-accuse-de-colporter-des-cliches-antisemites/",
+  "https://www.i24news.tv/fr/actu/france/1594810752-france-jean-luc-melenchon-accuse-de-repandre-des-cliches-antisemites",
+  "https://www.jta.org/quick-reads/far-left-french-politician-accuses-jews-of-being-responsible-for-jesus-death",
+  "https://www.algemeiner.com/2020/07/16/french-far-left-leader-accused-of-voicing-antisemitic-jews-killed-jesus-trope/",
+]
+
+[[article]]
+id = "63"
+title = "Mélenchon : Zemmour « ne doit pas être antisémite », car il reproduit des « traditions […] beaucoup liées au judaïsme »"
+date = 2021-10-28
+tags = ["antisémitisme", "Mélenchon", "Zemmour"]
+description = """Sur BFMTV, on demande à Jean-Luc Mélenchon si Éric Zemmour est antisémite. Il répond : « Monsieur Zemmour ne doit pas être antisémite parce qu'il reproduit beaucoup de scénarios culturels, on ne change rien à la tradition, on ne bouge pas, la créolisation, mon Dieu, quelle horreur ! Tout ça, ce sont des traditions qui sont beaucoup liées au judaïsme. Cela a ses mérites, cela lui a permis de survivre dans l'Histoire. »
+
+Des responsables de plusieurs bords lui reprochent d'avoir présenté les idées de Zemmour comme issues du judaïsme. Le lendemain, sur Facebook, Mélenchon reconnaît s'être mal exprimé mais rejette les accusations."""
+links = [
+  "https://fr.timesofisrael.com/encore-accuse-dantisemitisme-le-mea-culpa-en-demi-teinte-de-jean-luc-melenchon/",
+  "https://www.algemeiner.com/2021/11/01/these-traditions-are-linked-to-judaism-french-far-left-leader-melenchon-offers-bizarre-defense-of-far-right-pundit-over-charge-of-antisemitism/",
+  "https://www.timesofisrael.com/frances-chief-rabbi-jewish-presidential-hopeful-is-an-antisemite/",
+]
